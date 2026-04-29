@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libsrtp",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE",
+        "Version Number": "a52756acb1c5e133089c798736dd171567df11f5",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/deps/libsrtp.git@a52756acb1c5e133089c798736dd171567df11f5",
+        "Description": "第三方软件libsrtp，安全实时传输协议库"
+    }
+]
